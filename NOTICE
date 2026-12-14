@@ -1,0 +1,17 @@
+SwanGo Mobile — Local-First Personal Finance & On-Device AI (Apache-2.0)
+Copyright 2026 Aldeon / Celio Vieira
+
+This application is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+On-Device Optional Open-Weights Model Attribution (downloaded on user request):
+- Qwen2.5-0.5B-Instruct-GGUF (Apache-2.0) — Alibaba Cloud / Qwen Team
+- Qwen2.5-1.5B-Instruct-GGUF (Apache-2.0) — Alibaba Cloud / Qwen Team
+- Qwen3-1.7B-GGUF (Apache-2.0) — Alibaba Cloud / Qwen Team
+- Qwen3-4B-GGUF (Apache-2.0) — Alibaba Cloud / Qwen Team
+- SmolVLM2-500M-Video-Instruct-GGUF + mmproj (Apache-2.0) — HuggingFaceTB / ggml-org
+
+Runtime & Cryptography Attribution:
+- llama.rn / llama.cpp (MIT)
+- @shopify/react-native-skia (MIT)
+- @noble/hashes (MIT)
+- fflate (MIT)

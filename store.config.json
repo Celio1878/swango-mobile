@@ -1,0 +1,34 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "appId": "6843360178",
+    "bundleId": "com.aldeon.swango",
+    "teamId": "FB4PSXG7V7",
+    "sku": "swango",
+    "categories": ["FINANCE", "PRODUCTIVITY"],
+    "copyright": "2026 Celio Vieira · Aldeon",
+    "localizations": {
+      "en-US": {
+        "title": "SwanGo Finance",
+        "subtitle": "Finance Control, B3 & Can I Buy",
+        "supportUrl": "https://aldeon.app/swango/support",
+        "marketingUrl": "https://aldeon.app/swango",
+        "privacyPolicyUrl": "https://aldeon.app/swango/privacy",
+        "keywords": "personal finance,budget,b3,darf,can i buy,cashflow,investments,fii,crypto"
+      },
+      "pt-BR": {
+        "title": "SwanGo Finance",
+        "subtitle": "Controle Financeiro, B3 & DARF",
+        "supportUrl": "https://aldeon.app/swango/support",
+        "marketingUrl": "https://aldeon.app/swango",
+        "privacyPolicyUrl": "https://aldeon.app/swango/privacy",
+        "keywords": "finanças pessoais,orçamento,b3,darf,posso comprar,fluxo de caixa,fii,acoes"
+      }
+    }
+  },
+  "google": {
+    "packageName": "com.aldeon.swango",
+    "category": "FINANCE",
+    "privacyPolicyUrl": "https://aldeon.app/swango/privacy"
+  }
+}
